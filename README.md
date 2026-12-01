@@ -1,5 +1,3 @@
-# scrambling-jam
-Tool for generating texts with mistakes:
+# lily-audio-libraries
+All my free sound effects libraries and packs 
 
-- for nlp testing,
-- for job interview (making test assignments for translators, editors, proofreaders, linguistic support team, etc).
